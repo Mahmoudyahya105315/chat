@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+chat.db
+bot_config.json
+app.py
+arabic-words.txt
+arabic-words-ordered.txt
+arabic-index.bin
+TashkeelKitab/
